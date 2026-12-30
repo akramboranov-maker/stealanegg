@@ -1,0 +1,6 @@
+{
+  "name": "GTA 5: PIXEL WORLD",
+  "description": "A massive, fully playable 2D top-down pixel-art open-world crime adventure with 55+ missions, 18 drivable vehicles, enterable interiors, dynamic weather, traffic AI, police wanted system, shops, customization, and radio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
